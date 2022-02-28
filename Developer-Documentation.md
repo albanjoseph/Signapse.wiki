@@ -1,1 +1,1 @@
-You can view our developer documentation [here](https://albanjoseph.github.io/Signapse).
+You can view our developer documentation [here](https://albanjoseph.github.io/Signapse/html/index.html).
