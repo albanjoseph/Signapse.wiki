@@ -1,3 +1,1 @@
-<p align="center">
-  <img src="https://github.com/albanjoseph/Signapse/blob/dev/images/logo.png" alt="Signapse Logo" width="100"/>
-</p>
+If you have any questions or queries please contact us at: signapse.glasgow@gmail.com.
