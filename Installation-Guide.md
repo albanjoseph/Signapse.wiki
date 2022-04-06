@@ -3,25 +3,19 @@
 ```
 git clone https://github.com/albanjoseph/Signapse
 ```
-**2. Follow the Automatic or Manual setup instructions below.**
-## Automatic
-**1. Enter the Signapse project directory**
+**2. Enter the Signapse project directory**
 ```
 cd Signapse
 ```
-**2. Run the  `setup.sh` script.**
+**3. Run the `setup.sh` script to install all dependencies.**
 ```
 bash setup.sh
 ```
-## Manual
-**1. Install all dependencies**
+**4. Run the `build.sh` script to build Signapse.**
 ```
-sudo apt install gcc
-sudo apt install cmake
-sudo apt install libopencv-dev
+bash build.sh
 ```
-**2. Build the executable**
+**5. Launch Signapse by running the executable located in the ```bin/``` directory**
 ```
-cmake ./build
-make Signapse
+bin/Signapse
 ```
