@@ -1,1 +1,0 @@
-Use this page to add links to all releases, show we have some sort of release strategy
