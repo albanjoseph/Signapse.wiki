@@ -1,4 +1,4 @@
-# Release Sprints
+# Release Strategy and Sprints
 
 Development efforts have been split across three major sprints; at the conclusion of each sprint, a release of Signapse has been created. The first sprint has focused on building a bare-bones video processing pipeline, training neural network models for recognition of hand signs and providing an interface to the user via the command line. The second sprint has re-architected the system to make use of the callback design pattern, integrated unit testing with Google's test framework and provided a GUI for user interaction. In the final sprint, (...) 
 
