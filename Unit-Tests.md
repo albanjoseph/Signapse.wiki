@@ -1,0 +1,26 @@
+Unit tests have been written for the Signapse code-base where applicable. We have chosen to write our unit tests within the Google Test framework (see [here](https://github.com/google/googletest)) as this was judged to be an easy way to develop test suites quickly and includes tools to organise tests into set groups. 
+
+You can build our test library with the regular build script:
+```
+bash build.sh
+```
+
+Or, navigate to the `test` directory and build
+```
+cd test/
+cmake .
+make 
+```
+
+Run our tests with the command (recommended):
+```
+./test/main
+```
+
+Or, if you prefer `ctest`, you may run:
+```
+ctest
+```
+
+Warning: this method treats the whole test library as a single executable; the output will be far less verbose than executing `test/main`. 
+
