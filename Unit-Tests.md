@@ -24,3 +24,4 @@ ctest
 
 Warning: this method treats the whole test library as a single executable; the output will be far less verbose than executing `test/main`. 
 
+Our test library is called with our continuous integration GitHub action, [Build and Test](https://github.com/albanjoseph/Signapse/actions/workflows/cmake_build.yml). 
