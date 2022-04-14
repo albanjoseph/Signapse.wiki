@@ -1,8 +1,18 @@
 # Processing Architecture
 
+The main effort in software architecture design has been for the Signapse video processing pipeline. A basic pipeline is shown in the diagram below. The initial element, `Camera` creates events, these are passed along pipeline links and consumed by the GUI; along the way, various pipeline links process these events, modifying the data. Callbacks pass the type `Scene`, which has been created to store information about a given camera frame including metadata and the frame pixel values. 
+
 <p align="center">
   <img src="https://github.com/albanjoseph/Signapse/blob/dev/images/pipeline.png" />
 </p>
+
+Pipeline links have been crafted to adhere strongly to SOLID object-oriented principles. This can be described by the inheritance hierarchy, shown by the UML diagram below. At the top, the basic interface, `SceneCallback` defines a pure virtual method, `NextScene()` which allows an inheriting class to be the recipient of a `Scene` via a callback. The derived class, `PipelineLink` adds the method `RegisterCallback`, this enables transmission and reception of `Scene` objects, suitable for intermediate video processing stages. The specific sta 
+
+<p align="center">
+  <img src="https://github.com/albanjoseph/Signapse/blob/dev/images/classSceneCallback__inherit__graph.png" />
+</p>
+
+
 
 </br>
 
