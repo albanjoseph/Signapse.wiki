@@ -18,6 +18,6 @@ A separate integration machine builds and hosts documentation for our code-base.
 
 # Issues
 
-GitHub issues have been used to divide work among the team. When issues are addressed, their numbers have been included in commit messages where possible. Milestones have been used to assign issue work to the three project sprints, this gives a clear indicator of how much work is required for the next sprint and helps effectively organise efforts to meet the nearest target. 
+GitHub issues have been used to track deliverables and divide work among the team. When issues are addressed, their numbers have been included in commit messages where possible. Milestones have been used to assign issue work to the three project sprints, this gives a clear indicator of how much work is required for the next sprint and helps effectively organise efforts to meet the nearest target. 
 
 To see the full list of project issues, take a look at our [issues page](https://github.com/albanjoseph/Signapse/issues), likewise with our [milestones page](https://github.com/albanjoseph/Signapse/milestones).
