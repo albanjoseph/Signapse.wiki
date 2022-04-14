@@ -31,7 +31,7 @@ After some experimentation, we found the best architecture to use was a MobileNe
 ## Dataset
 Our MobileNetv2 instance is trained using a transfer learning approach. The initial network is trained on the ImageNet dataset (available [here](https://image-net.org/)) and further learning is performed on a freely available ASL dataset (available on Kaggle [here](https://www.kaggle.com/datasets/grassknoted/asl-alphabet)). 
 
-## Training Results
+<## Training Results>
 <add some of the graphs from the training script>
 
 ## Try it Out! 
