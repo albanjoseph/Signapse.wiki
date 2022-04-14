@@ -17,5 +17,5 @@ bash build.sh
 ```
 **5. Launch Signapse by running the executable located in the ```bin/``` directory**
 ```
-./bin/Signapse
+bin/Signapse
 ```
