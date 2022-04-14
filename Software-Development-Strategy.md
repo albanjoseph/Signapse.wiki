@@ -1,6 +1,6 @@
 # Release Strategy and Sprints
 
-Development efforts have been split across three major sprints; at the conclusion of each sprint, a release of Signapse has been created. The first sprint has focused on building a bare-bones video processing pipeline, training neural network models for recognition of hand signs and providing an interface to the user via the command line. The second sprint has re-architected the system to make use of the callback design pattern, integrated unit testing with Google's test framework and provided a GUI for user interaction. In the final sprint, (...) 
+Development efforts have been split across three major sprints; at the conclusion of each sprint, a release of Signapse has been created. The first sprint has focused on building a bare-bones video processing pipeline, training neural network models for recognition of hand signs and providing an interface to the user via the command line. The second sprint has re-architected the system to make use of the callback design pattern, integrated unit testing with Google's test framework and provided a GUI for user interaction. In the final sprint, the software has been finished to a production standard including refactoring, documentation and remaining unit tests; the product has also been marketed on social media channels. 
 
 For a given release, the `dev` branch is merged to `main` and a release is constructed after integration tests are shown to have passed. Software on the `main` branch is always ensured to be passing tests and is always a copy of the latest Signapse release. 
 
