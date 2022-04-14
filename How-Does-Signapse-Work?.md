@@ -1,6 +1,6 @@
 # Processing Architecture
 
-
+![](https://github.com/albanjoseph/Signapse/blob/dev/images/pipeline.pdf)
 
 # Neural Network Classifier
 To recognise hand signs in the camera feed, Signapse makes use of a Convolutional Neural Network (CNN) classifier. This is an image processing neural network that produces an output for the likelihood of what sign is within the input image. This necessitates video processing to be performed on a per-image basis; a large motivation for our video pipeline structure. CNNs classifiers typically output multiple values with a range of confidences, we simplify this to one (maximum confidence) value per input. To keep things simple, we have decided to only classify between a set of alphabet hand signs with a view to expand to more complex signs in the future. 
