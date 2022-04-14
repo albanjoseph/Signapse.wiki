@@ -1,18 +1,18 @@
 # Processing Architecture
 
-The main effort in software architecture design has been for the Signapse video processing pipeline. A basic pipeline is shown in the diagram below. The initial element, `Camera` creates events, these are passed along pipeline links and consumed by the GUI; along the way, various pipeline links process these events, modifying the data. Callbacks pass the type `Scene`, which has been created to store information about a given camera frame including metadata and the frame pixel values. 
+The main effort in software architecture design has been for the Signapse video processing pipeline. A basic pipeline is shown in the diagram below. The initial element, `Camera` creates events, these are passed along pipeline links and consumed by the GUI; along the way, various pipeline links process these events, modifying the data and passing downstream. Callbacks deal with the type `Scene`, this has been created to store information about a given camera frame including metadata and the frame pixel values. 
 
 <p align="center">
   <img src="https://github.com/albanjoseph/Signapse/blob/dev/images/pipeline.png" />
 </p>
 
-Pipeline links have been crafted to adhere strongly to SOLID object-oriented principles. This can be described by the inheritance hierarchy, shown by the UML diagram below. At the top, the basic interface, `SceneCallback` defines a pure virtual method, `NextScene()` which allows an inheriting class to be the recipient of a `Scene` via a callback. The derived class, `PipelineLink` adds the method `RegisterCallback`, this enables transmission and reception of `Scene` objects, suitable for intermediate video processing stages. The specific sta 
+Pipeline links have been crafted to adhere strongly to SOLID object-oriented principles. This can be described by the inheritance hierarchy, shown by the UML diagram below. At the top, the basic interface, `SceneCallback` defines a pure virtual function, `NextScene()` which allows an inheriting class to be the recipient of a `Scene` via a callback. The derived class, `PipelineLink` adds the method `RegisterCallback`; this enables transmission and reception of `Scene` objects, suitable for intermediate video processing stages. These interfaces are then further derived to produce pipeline elements that are interchangeable and serve a common interface. The `Camera` object inherits `PipelineLink` and adds functionality to interface with camera hardware, the `PreProcessor` object handles image processing required (including pixel formatting and drawing rectangles). `LinkSplitter` inherits `PipelineLink` while adding a secondary callback so that a scene may be passed to two further elements (NOTE: this is pass-by-reference, `LinkSplitter` does not allocate heap memory). For latency-bound elements, the `SchedulableLink` has been derived from `PipelineLink` this is further described in section (whatever). `GUI` inherits `SceneCallback` as it has no requirement to pass scenes further downstream. 
 
 <p align="center">
   <img src="https://github.com/albanjoseph/Signapse/blob/dev/images/classSceneCallback__inherit__graph.png" />
 </p>
 
-
+The remaining application logic constructs this pipeline in the arrangement shown below.
 
 </br>
 
