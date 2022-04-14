@@ -1,6 +1,6 @@
 Unit tests have been written for the Signapse code-base where applicable. We have chosen to write our unit tests within the Google Test framework (see [here](https://github.com/google/googletest)). This is judged to be an easy way to develop test suites quickly without producing large numbers of executables. Google Test includes tools to organise tests into set groups which aids in writing clear and concise testing routines.
 
-The system dependencies for Google test are installed with our `setup.sh` script. Alternatively, they may be installed with `apt`:
+The system dependencies for Google Test are installed with our `setup.sh` script. Alternatively, they may be installed with `apt`:
 
 ```
 sudo apt install libgtest-dev
