@@ -31,8 +31,5 @@ After some experimentation, we found the best architecture to use was a MobileNe
 ## Dataset
 Our MobileNetv2 instance is trained using a transfer learning approach. The initial network is trained on the ImageNet dataset (available [here](https://image-net.org/)) and further learning is performed on a freely available ASL dataset (available on Kaggle [here](https://www.kaggle.com/datasets/grassknoted/asl-alphabet)). 
 
-<## Training Results>
-<add some of the graphs from the training script>
-
 ## Try it Out! 
 You can try out training the model on the dataset and exporting into the OpenCV format! Have a look in the `README.md` in [`Signapse/tools/neural_network_training/`](https://github.com/albanjoseph/Signapse/tree/solid-check/tools/neural_network_training). We are excited for others to get involved and contribute new CNNs with capability for more sign distinguishing, please check it out!  
