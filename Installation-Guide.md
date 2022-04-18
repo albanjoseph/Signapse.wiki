@@ -26,9 +26,15 @@ cd Signapse
 ```
 bash setup.sh
 ```
+N.B. Signapse is heavily reliant on the OpenCV library, `setup.sh` installs a barebones version of OpenCV 4.5.X with only the required modules. This may still take up to 15 minutes on a Raspberry Pi and around 10 minutes on an x86 machine. Great time to grab a coffee and explore the [documentation](https://github.com/albanjoseph/Signapse/wiki/Developer-Documentation). 
 **4. Run the `build.sh` script to build Signapse.**
 ```
 bash build.sh
+```
+Alternatively, build Signapse with `cmake` and `make`:
+```
+cmake .
+make
 ```
 **5. Launch Signapse by running the executable located in the ```bin/``` directory**
 ```
