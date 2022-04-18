@@ -1,6 +1,6 @@
 # Prerequisites
 
-Raspberry Pi:
+**Raspberry Pi:**
 - We recommend using a Raspberry Pi 4B. But any model **should** work.
 - Fresh installation of Raspbian; we recommend using Raspbian Buster over the more recent Bullseye release.
   - See [here](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/) for a guide on flashing and installing Raspbian onto your SD card. 
@@ -8,7 +8,7 @@ Raspberry Pi:
   - See [here](https://picamera.readthedocs.io/en/release-1.13/quickstart.html) for hardware installation instructions. Remember to enable camera input with `raspi-config`!
 - A display, mouse and keyboard. 
 
-Ubuntu (desktop):
+**Ubuntu (desktop):**
 - A webcam or USB camera compatible with OpenCV. This should usually not require further configuration.
 
 To follow the subsequent install procedure, you will also need `git`. This may be installed with `sudo apt install git`. 
@@ -26,7 +26,7 @@ cd Signapse
 ```
 bash setup.sh
 ```
-Note: Signapse is heavily reliant on a version of the OpenCV library which must be built from source, `setup.sh` builds a barebones version of this library with only the required modules. This may still take up to 15 minutes on a Raspberry Pi and around 10 minutes on an x86 machine. Great time to grab a coffee and explore some of our other wiki entries, or our [releases page](https://github.com/albanjoseph/Signapse/releases). 
+**Note:** Signapse is heavily reliant on a version of the OpenCV library which must be built from source, `setup.sh` builds a barebones version of this library with only the required modules. This may still take up to 15 minutes on a Raspberry Pi and around 10 minutes on an x86 machine. Great time to grab a coffee and explore some of our other wiki entries, or our [releases page](https://github.com/albanjoseph/Signapse/releases). 
 
 **4. Run the `build.sh` script to build Signapse.**
 ```
