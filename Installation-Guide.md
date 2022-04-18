@@ -6,7 +6,7 @@ Raspberry Pi:
   - See [here](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/) for a guide on flashing and installing Raspbian onto your SD card. 
 - Raspberry Pi camera module.
   - See [here](https://picamera.readthedocs.io/en/release-1.13/quickstart.html) for hardware installation instructions. Remember to enable camera input with `raspi-config`!
-- A display
+- A display, mouse and keyboard. 
 
 Ubuntu (desktop):
 - A webcam or USB camera compatible with OpenCV. This should usually not require further configuration.
