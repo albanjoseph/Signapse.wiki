@@ -1,9 +1,3 @@
-
-
-https://user-images.githubusercontent.com/33161910/163892551-9981bed9-c937-40c7-895c-3d979fa1e0d9.mp4
-
-
-
 # Prerequisites
 
 **Raspberry Pi:**
@@ -18,6 +12,8 @@ https://user-images.githubusercontent.com/33161910/163892551-9981bed9-c937-40c7-
 - A webcam or USB camera compatible with OpenCV. This should usually not require further configuration.
 
 To follow the subsequent install procedure, you will also need `git`. This may be installed with `sudo apt install git`. 
+# Installation Video
+[![Install Guide](https://github.com/albanjoseph/Signapse/blob/main/images/install_guide_thumbnail.png)](https://www.youtube.com/watch?v=I-UpxTHhook&ab_channel=Signapse "Little red riding hood - Click to Watch!")
 
 # Install Procedure 
 **1. Clone the repository.**
