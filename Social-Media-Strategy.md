@@ -2,7 +2,7 @@
 <img src="https://github.com/albanjoseph/Signapse/blob/main/images/social_media.jpg" alt="logo" width="600" div al ign=center />
 
 # Social Media Strategy
-To allow our open source learning tool to reach as many people as possible we have put an emphasis on our outreach and online presence. From the start of our project's development and during our 3 milestone releases we kept our followers up to date with the latest Signapse news. 
+To allow our open source learning tool to reach as many people as possible we have put an emphasis on our outreach and online presence. From the start of our project's development and during our 3 milestone releases we kept our followers up to date with the latest Signapse news. We reach out using Facebook, Twitter, Instagram, TikTok, YouTube and even some [posts on Reddit](https://www.reddit.com/r/raspberry_pi/comments/tr6s9h/signapse_harnessing_raspberry_pi_and_cnns_to/). 
 
 Our project has been featured on multiple tech journals including <a href="https://www.hackster.io/news/signapse-aims-to-turn-a-raspberry-pi-into-an-artificially-intelligent-tutor-for-sign-language-ec1a08d0fc36"> Hackster.io</a> and 
     <a href="https://channel969.com/signapse-goals-to-flip-a-raspberry-pi-into-an-artificially-clever-tutor-for-signal-language/"> Channel 969</a>.
