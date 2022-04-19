@@ -13,7 +13,7 @@
 
 To follow the subsequent install procedure, you will also need `git`. This may be installed with `sudo apt install git`. 
 # Installation Video
-[![Install Guide](https://github.com/albanjoseph/Signapse/blob/main/images/install_guide_thumbnail.png)](https://www.youtube.com/watch?v=I-UpxTHhook&ab_channel=Signapse "Little red riding hood - Click to Watch!")
+[![Install Guide](https://github.com/albanjoseph/Signapse/blob/main/images/install_guide_thumbnail.png)](https://www.youtube.com/watch?v=I-UpxTHhook&ab_channel=Signapse "Signapse Installation Guide - Click to Watch!")
 
 # Install Procedure 
 **1. Clone the repository.**
