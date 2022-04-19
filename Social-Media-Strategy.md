@@ -7,7 +7,7 @@ To allow our open source learning tool to reach as many people as possible we ha
 Our project has been featured on multiple tech journals including <a href="https://www.hackster.io/news/signapse-aims-to-turn-a-raspberry-pi-into-an-artificially-intelligent-tutor-for-sign-language-ec1a08d0fc36"> Hackster.io</a> and 
     <a href="https://channel969.com/signapse-goals-to-flip-a-raspberry-pi-into-an-artificially-clever-tutor-for-signal-language/"> Channel 969</a>.
 
-Our <a href="https://www.tiktok.com/@gu_signapse/video/7084570511560199430?is_from_webapp=1&sender_device=pc">viral TikTok</a> debut reached almost 30,000 views. This video gained interest and raised interesting questions and feature requests which pushed our project in the correct direction. We have been successful in building an organic following on TikTok of over 150 potential end-users. 
+Our <a href="https://www.tiktok.com/@gu_signapse/video/7084570511560199430?is_from_webapp=1&sender_device=pc">viral TikTok</a> debut reached almost 30,000 views. This video gained interest and raised interesting questions and feature requests which pushed our project in the correct direction. We have been successful in building an organic following on TikTok of over 200 potential end-users. 
 
 Thanks to this social media effort, our project impressively features in the top 5 results of a "Signapse" Google search.
 
